@@ -1588,8 +1588,7 @@
     toast.classList.add('show');
     setTimeout(() => toast.classList.remove('show'), 3200);
   }
-</script>
-  <script>
+<script>
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {
       navigator.serviceWorker.register('./sw.js');
